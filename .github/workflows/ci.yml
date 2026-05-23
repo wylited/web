@@ -22,7 +22,7 @@ jobs:
         curl --proto '=https' --tlsv1.2 -sSf https://just.systems/install.sh | bash -s -- --to /usr/local/bin
 
     - name: Install Typst
-      uses: typst-community/setup-typst@v4
+      uses: typst-community/setup-typst@v5
 
     - name: Run build
       run: just build

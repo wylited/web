@@ -51,10 +51,20 @@
 
     show: word-count
 
+    // Preconnect to Google Fonts (saves DNS+TLS round-trip)
+    html.elem("link", attrs: (rel: "preconnect", href: "https://fonts.googleapis.com"))[]
+    html.elem("link", attrs: (rel: "preconnect", href: "https://fonts.gstatic.com", crossorigin: ""))[]
     // TODO update these to #html.link()[] and #html.base()[] and place them in head
     html.elem("link", attrs: (rel: "icon", type: "image/x-icon", href: "/favicon.ico"))
     html.elem("link", attrs: (rel: "stylesheet", href: "/styles.css"))[]
     html.elem("link", attrs: (rel: "stylesheet", href: "/highlight.css"))[]
+    // Meta tags
+    html.elem("meta", attrs: (name: "description", content: "wylited's corner of the internet — writeups, math, and assorted curiosities"))[]
+    html.elem("meta", attrs: (name: "author", content: "wylited"))[]
+    html.elem("meta", attrs: (property: "og:site_name", content: "wylited's web presence"))[]
+    html.elem("meta", attrs: (property: "og:type", content: "website"))[]
+    html.elem("meta", attrs: (name: "theme-color", content: "#4cbf99", media: "(prefers-color-scheme: light)"))[]
+    html.elem("meta", attrs: (name: "theme-color", content: "#95E6CB", media: "(prefers-color-scheme: dark)"))[]
     html.elem("base", attrs: (target: "_blank"))[]
     doc
 }

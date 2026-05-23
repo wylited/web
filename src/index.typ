@@ -5,7 +5,7 @@
 #show: format
 
 #set document(
-    title: [wypage]
+    title: [wylited's web presence]
 )
 
 #line(length: 100%)
