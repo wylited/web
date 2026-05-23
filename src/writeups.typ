@@ -12,16 +12,29 @@
 
 = Technical Reports & Writeups
 
-My postmortem writeups for CTF challenges and (soon) other academic investigations, sorted by topics I think they pertain most relevant to.
+You could call this a collation of my investigations, whether it be in CTF, academia, or projects, organized into topics and sorted by how much I like them.
 
-== Cryptography
+Much more coming soon, stay tuned!
+
+== Binary Exploitation (pwn)
+
+- #link("/SecureCommunicationAdvanced")[Secure Communication (advanced)], a pwn challenge for PolyuCTF 2026.
+
+== Cryptography (Crypto)
 
 - #link("/fractional-rsa")[Fractional RSA], a Week 8 COMP2633 (2025) Homework.
-- #link("/fire-drop")[Fire Drop], a misc challenge for Firebird CTF 2025.
+
+== Pentesting 
+
 - #link("/Cioccollato")[Cioccollato], a pentest challenge for PolyuCTF 2026.
-- #link("/SecureCommunicationAdvanced")[Secure Communication (advanced)], a pwn challenge for PolyuCTF 2026.
+
+== Forensics (4&6)
+
 - #link("/OneClick")[One Click Decryption], a forensics challenge for PolyuCTF 2026.
 
-More coming soon, Stay tuned!
+== Misc
+
+- #link("/fire-drop")[Fire Drop], a misc challenge for Firebird CTF 2025.
+
 
 #line(length: 100%)
