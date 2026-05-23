@@ -9,25 +9,14 @@
  *
  * This file applies responsive typography defaults globally to the <body>
  * and all child elements, automatically scaling based on viewport size.
+ *
+ * NOTE: Body layout (max-width, margin, padding) is in base.css.
+ *       Figure/SVG rules are in svg-math.css.
  */
 
 /* =================================================================
-   BASE TYPOGRAPHY SETUP
+   BASE TYPOGRAPHY
    ================================================================= */
-
-body {
-  /* Center the content and limit width for readability by default */
-  /* Remove 'max-width' and 'margin-left/right' if you want full width */
-  max-width: 65ch;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1rem;
-  padding-right: 1rem;
-
-  /* Base font settings */
-  font-size: 1rem;
-  line-height: 1.75;
-}
 
 /* Vertical rhythm */
 body > * + * {
@@ -164,20 +153,12 @@ hr {
   margin-bottom: 3em;
 }
 
-/* Images and figures */
-img, video, figure {
+/* Images */
+img, video {
   margin-top: 2em;
   margin-bottom: 2em;
-}
-
-img, video {
   max-width: 100%;
   height: auto;
-}
-
-figure > * {
-  margin-top: 0;
-  margin-bottom: 0;
 }
 
 figcaption {
@@ -301,10 +282,9 @@ body > :last-child {
 
 /* =================================================================
    RESPONSIVE TYPOGRAPHY SCALING
-   Automatically adjusts font sizes based on viewport width
    ================================================================= */
 
-/* Small screens: Equivalent to prose-sm (14px base) */
+/* Small screens: prose-sm (14px base) */
 @media (max-width: 640px) {
   body {
     font-size: 0.875rem;
@@ -343,11 +323,6 @@ body > :last-child {
     line-height: 1.4285714;
   }
 
-  img, video, figure {
-    margin-top: 1.7142857em;
-    margin-bottom: 1.7142857em;
-  }
-
   blockquote {
     margin-top: 1.3333333em;
     margin-bottom: 1.3333333em;
@@ -360,7 +335,7 @@ body > :last-child {
   }
 }
 
-/* Medium screens: Transition between base and lg (17px base) */
+/* Medium screens: transition (17px base) */
 @media (min-width: 641px) and (max-width: 1024px) {
   body {
     font-size: 1.0625rem;
@@ -368,7 +343,7 @@ body > :last-child {
   }
 }
 
-/* Large screens: Equivalent to prose-lg (18px base) */
+/* Large screens: prose-lg (18px base) */
 @media (min-width: 1025px) {
   body {
     font-size: 1.125rem;
@@ -408,11 +383,6 @@ body > :last-child {
     line-height: 1.5555556;
   }
 
-  img, video, figure {
-    margin-top: 1.7777778em;
-    margin-bottom: 1.7777778em;
-  }
-
   blockquote {
     margin-top: 1.6666667em;
     margin-bottom: 1.6666667em;
@@ -425,7 +395,7 @@ body > :last-child {
   }
 }
 
-/* Extra large screens: Equivalent to prose-xl (20px base) */
+/* Extra large screens: prose-xl (20px base) */
 @media (min-width: 1280px) {
   body {
     font-size: 1.25rem;
@@ -465,15 +435,10 @@ body > :last-child {
     line-height: 1.6;
   }
 
-  img, video, figure {
-    margin-top: 2em;
-    margin-bottom: 2em;
-  }
-
   blockquote {
     margin-top: 1.6em;
     margin-bottom: 1.6em;
-    padding-left: 1.0666667em;
+    padding-left: 1.066667em;
   }
 
   hr {

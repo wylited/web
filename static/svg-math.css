@@ -1,0 +1,103 @@
+/* =================================================================
+   SVG-MATH.CSS — Typst HTML output: SVG & math rendering
+   ================================================================= */
+
+/* ----- Inline math (span.math > svg) ----- */
+
+span.math {
+  display: inline-block;
+  vertical-align: baseline;
+  line-height: 1;
+}
+
+span.math > svg.typst-frame {
+  display: inline;
+  vertical-align: baseline;
+  overflow: visible;
+}
+
+/* ----- Block math (figure.math > svg) ----- */
+
+figure.math {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5em auto;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+}
+
+figure.math > svg.typst-frame {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----- Typst diagram figures (figure.typst) ----- */
+
+figure.typst {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 2em auto;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+figure.typst > svg.typst-frame {
+  display: block;
+  width: 80%;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--hr-color);
+  border-radius: 4px;
+  padding: 1rem;
+  background-color: var(--svg-bg);
+}
+
+/* ----- Dark mode: invert hardcoded SVG colors ----- */
+/* Typst emits fill="#000000" / stroke="#000000" on every glyph.
+   CSS cannot override SVG presentation attributes, so we use
+   filter to invert black→white and restore color hues. */
+
+@media (prefers-color-scheme: dark) {
+  span.math > svg.typst-frame {
+    filter: invert(1) hue-rotate(180deg);
+  }
+
+  figure.math > svg.typst-frame {
+    filter: invert(1) hue-rotate(180deg);
+  }
+
+  figure.typst > svg.typst-frame {
+    filter: invert(1) hue-rotate(180deg);
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: var(--hr-color);
+  }
+}
+
+/* ----- Responsive adjustments ----- */
+
+@media (max-width: 640px) {
+  figure.typst > svg.typst-frame {
+    width: 95%;
+    padding: 0.5rem;
+  }
+
+  figure.math {
+    margin: 1em auto;
+  }
+}
+
+/* ----- SVG global safety net ----- */
+
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+svg, svg * {
+  max-width: 100%;
+  box-sizing: border-box;
+}

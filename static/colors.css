@@ -1,4 +1,8 @@
-/* Light mode colors */
+/* ================================================================
+   COLORS.CSS — Custom properties, light/dark mode, links
+   ================================================================ */
+
+/* Light mode colors (default) */
 :root {
     --bg-color: #fcfcfc;
     --text-color: #5c6166;
@@ -7,6 +11,11 @@
     --link-hover-color: #F07171;
     --selection-color: #FF773399;
     --hr-color: #84878b;
+
+    /* SVG theming — used by svg-math.css */
+    --svg-fill: #000000;
+    --svg-stroke: #000000;
+    --svg-bg: transparent;
 }
 
 /* Dark mode colors */
@@ -19,6 +28,11 @@
         --link-hover-color: #F07178;
         --selection-color: #ff773399;
         --hr-color: #565a6e;
+
+        /* SVG theming — used by svg-math.css */
+        --svg-fill: var(--text-color);
+        --svg-stroke: var(--text-color);
+        --svg-bg: transparent;
     }
 }
 
