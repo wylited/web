@@ -32,7 +32,7 @@ Much more coming soon, stay tuned!
 
 - #link("/OneClick")[One Click Decryption], a forensics challenge for PolyuCTF 2026.
 
-== Misc
+== Miscellaneous (Misc)
 
 - #link("/fire-drop")[Fire Drop], a misc challenge for Firebird CTF 2025.
 

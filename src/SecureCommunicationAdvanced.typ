@@ -35,7 +35,7 @@ The challenge provides a binary `chal`, which is a *Bun standalone executable*. 
 
 The protocol uses *RSA-OAEP 4096-bit* for key exchange, after which all communication is encrypted and serialized.
 
-Crucially, unlike the standard version which used `JSON5`, this advanced version uses *`bun:jsc`* for serialization:
+Crucially, unlike the standard version which used `JSON5`, this advanced version uses `bun:jsc` for serialization:
 
 ```javascript
 import { deserialize as R } from "bun:jsc";
@@ -71,7 +71,7 @@ if(t.name.match(/^[a-zA-Z0-9_\-\.]html$/)||i.type==="text/html"){
 }
 ```
 
-The vulnerability lies in how `Bun.write` handles `i.content`. If `i.content` is a *`Bun.file()` object*, `Bun.write` will read from that file and write its content to the destination.
+The vulnerability lies in how `Bun.write` handles `i.content`. If `i.content` is a `Bun.file()` object, `Bun.write` will read from that file and write its content to the destination.
 
 Since `bun:jsc` `deserialize` allows us to pass serialized `Bun.file()` objects, we can construct a malicious payload where `content` is `Bun.file("/flag")`. When the server deserializes this and calls `Bun.write`, it unwittingly reads the flag from the server's filesystem and writes it to `/tmp`.
 
