@@ -35,5 +35,4 @@ A brief collation of my research and investigations from topics relating to CTF 
 - #link(<One-Click-Decryption>)[One Click Decryption], a 4&6s (Forensics) and crypto challenge in PolyUCTF2026 that requires breaking through VMware encryption and recovering BitLocker keys from vTPM/NVRAM.
 
 - #link(<Fire-Drop>)[Fire-Drop], a miscellaneous challenge for FirebirdCTF2026 involving archive manipulation, network traffic analysis and password cracking.
- 
 ]

@@ -20,5 +20,4 @@ Extended pieces of written work that I am content enough with to share.
 - #link(<pickles>)[pickles]
 
 Sorry there aren't many right now, expect more soon!
-
 ]

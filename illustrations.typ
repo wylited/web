@@ -125,5 +125,4 @@ Author: #link("https://github.com/johannes-wolf")[Johannes-wolf].
 A commutative map of the four core circuit variables, showing the differential and constitutive relationships that define $R$, $L$, and $C$. From my Extended Essay in Mathematics.
 
 Author: #link("https://github.com/wylited")[wylited]
-
 ]

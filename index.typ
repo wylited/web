@@ -22,5 +22,5 @@ A note that this website is completely generated in typst, and is experimental, 
 
 A series of some #link(<Reports>)[technical reports and writeups], on a breadth of academic topics. \
 If non-fiction is more of your style, a collection of #link(<Prose>)[prose]. \
-Or perhaps you don't like reading at all, in that case I have some #link(<Illustrations>)[illustrations]. \
+Or perhaps you don't like reading at all, in that case I have some #link(<Illustrations>)[illustrations].
 ]
