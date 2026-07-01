@@ -1,16 +1,12 @@
-// illustrations.typ
-#import "@preview/wordometer:0.1.5": total-words
 #import "@preview/cetz:0.4.2": canvas, draw, vector, matrix
-#import "setup.typ": format, center, right
-#show: format
+#import "@preview/commute:0.3.0": node, arr, commutative-diagram
+#import "lib.typ": page
 
-#set document(
-    title: [Illustrations]
-)
+#page("Illustrations/index.html", title: [illustrations], lbl: "Illustrations")[
 
-#line(length: 100%)
+= A collection of Typst Illustrations
 
-= A collection of Typst illustrations
+Please contact me if you have some cool illustrations you would like to submit!
 
 == Waves
 
@@ -104,6 +100,30 @@ Author: #link("https://github.com/johannes-wolf")[Johannes-wolf], (I believe).
 
 Pacioli's construction of the icosahedron. From the #link("https://github.com/cetz-package/cetz/blob/master/gallery/waves.typ")[Cetz Gallery].
 
-Author: #link("https://github.com/johannes-wolf")[Johannes-wolf], (I believe).
+Author: #link("https://github.com/johannes-wolf")[Johannes-wolf].
 
-#line(length: 100%)
+== RLC constituve-relation square
+
+#figure(
+    align(center, commutative-diagram(padding: 2em,
+      node-padding: (200pt, 200pt),
+      node((0, 0), [Voltage $(v)$], [Voltage]),
+      node((0, 1), [Flux $(Phi)$], [Flux]),
+      node((1, 0), [Charge $(Q)$], [Charge]),
+      node((1, 1), [Current $(i)$], [Current]),
+      arr([Voltage], [Flux], [$Phi = integral v dif t$]),
+      arr([Current], [Voltage], [Resistance ($R$)]),
+      arr([Voltage], [Current], [$R = v/i $]),
+      arr([Current], [Charge], [$Q = integral i dif t$]),
+      arr([Voltage], [Charge], [Capacitance ($C$)]),
+      arr([Charge], [Voltage], [$v = Q/C$]),
+      arr([Current], [Flux], [Inductance $(L)$]),
+      arr([Flux], [Current], [$L = Phi/i$]),
+    ))
+)
+
+A commutative map of the four core circuit variables, showing the differential and constitutive relationships that define $R$, $L$, and $C$. From my Extended Essay in Mathematics.
+
+Author: #link("https://github.com/wylited")[wylited]
+
+]

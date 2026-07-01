@@ -1,14 +1,7 @@
-// index.typ
 #import "@preview/cetz:0.4.2": canvas, draw, tree
-#import "@preview/wordometer:0.1.5": total-words
-#import "setup.typ": format, center, right
-#show: format
 
-#set document(
-    title: [meta]
-)
-
-#line(length: 100%)
+#import "lib.typ": page
+#page("Meta/index.html", title: [Meta], lbl: "Meta")[
 
 = An Autology
 
@@ -108,5 +101,4 @@ However, there were quite a few downsides to webx:
 1. The serverless functions would be compiled on the first call after a long time. Thus, if my website hadn't been visited in a while, it would take a few seconds to load all the pages again and be quite annoying.
 2. My website acted more or less like an #link("https://en.wikipedia.org/wiki/Single-page_application")[SPA] without history. This would cause issues for users when they tried to share links or navigate back pages.
 
-#sym.copyright 2025 #link("https://github.com/wylited/weby")[weby] #right[#total-words Words]
-#line(length: 100%)
+]
