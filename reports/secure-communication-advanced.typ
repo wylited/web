@@ -1,17 +1,9 @@
-#import "setup.typ": format, center, right, title
-#show: format
-
-#set document(
-    title: [Secure Communication (advanced)\ PolyUCTF 2026]
-)
-
+#import "../lib.typ": page
+#page("Reports/Secure-Communication-Advanced/index.html", title: [Secure Communication (Advanced) — PolyUCTF 2026], lbl: "Secure-Communication-Advanced")[
 #set heading(numbering: "1.")
 
-#line(length: 100%)
-
-#title()
-
-#line(length: 100%)
+#heading(numbering: none)[Secure Communication (Advanced)]
+#emph[PolyUCTF 2026]
 
 = Preface
 
@@ -140,3 +132,4 @@ Running the script extracts the flag:
 ```
 
 #line(length: 100%)
+]

@@ -5,8 +5,6 @@ Note: this project is still extremely *experimental*
 
 An opinionated personal website written in typst.
 
-TODO! The below is outdated and eeds to be updated later as we've updated to typst version 0.15
-
 ** Compilation
 If not using the nix flake.
 Compile with typst version 0.13.1

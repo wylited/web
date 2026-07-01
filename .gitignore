@@ -1,9 +1,10 @@
 # Build output directory
 dist/
 
-# PDFs and HTML are not tracked
-*.pdf
-**/*.pdf
+# HTML are not tracked
 *.html
 **/*.html
 .vercel
+
+# sorry i dont have this in my global gitignore
+.DS_Store

@@ -1,17 +1,9 @@
-#import "setup.typ": format, center, right, title
-#show: format
-
-#set document(
-    title: [Oneclick Decryption\ PolyUCTF 2026]
-)
-
+#import "../lib.typ": page
+#page("Reports/One-Click-Decryption/index.html", title: [One Click Decryption — PolyUCTF 2026], lbl: "One-Click-Decryption")[
 #set heading(numbering: "1.")
 
-#line(length: 100%)
-
-#title()
-
-#line(length: 100%)
+#heading(numbering: none)[One Click Decryption]
+#emph[PolyUCTF 2026]
 
 = Preface
 
@@ -145,3 +137,4 @@ PUCTF26{Bit10ck3r_15_n0t_s0_5ecur3_8c230f84a6a83ace6a51debf6bab5d32}
 ```
 
 #line(length: 100%)
+]

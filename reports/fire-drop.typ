@@ -1,40 +1,9 @@
-// #import "@preview/clean-math-paper:0.2.4": *
-#import "setup.typ": format, center, right, title
-#show: format
-
-// // Modify some arguments, which can be overwritten in the template call
-// #page-args.insert("numbering", "1/1")
-// #text-args-title.insert("size", 2em)
-// #text-args-title.insert("fill", black)
-// #text-args-authors.insert("size", 12pt)
-
-// #show: template.with(
-//   title: "Fractional RSA, COMP2633 Week 8 Homework B",
-//   authors: (
-//     (name: "Dhairya Shah"),
-//   ),
-//     date: [November 15th, 2025],
-//   heading-color: rgb("#101090"),
-//   link-color: rgb("#008002"),
-//   abstract: [
-// _Finding inverses of e modulo (p-1)(q-1) is too complicated.\ We can just use d = 1 / e._
-// ],
-//   keywords: ("Crypto", "RSA", "Oracle"),
-// )
-
-#set document(
-    title: [Fire-Drop\ Firebird CTF 2026]
-)
-
+#import "../lib.typ": page
+#page("Reports/Fire-Drop/index.html", title: [Fire-Drop — Firebird CTF 2026], lbl: "Fire-Drop")[
 #set heading(numbering: "1.")
 
-
-#line(length: 100%)
-
-// TODO Replace with #title once we get to a newer typst version
-#title()
-
-#line(length: 100%)
+#heading(numbering: none)[Fire-Drop]
+#emph[Firebird CTF 2026]
 
 = Preface
 
@@ -163,7 +132,7 @@ Sayako-kun stayed up until 3 AM trying to figure out what this flag.txt is...
 
 Let's take a look at his analysis...
 
-#image("sayako-fire-drop.png")
+#image("../assets/sayako-fire-drop.png")
 
 uhmm... I really don't know either.
 
@@ -182,4 +151,5 @@ Please never write a challenge like this again.
 At least give us the right flag in flag.txt or through some actual steganography...
 
 This is like super-encryption all over again. (P.S. I never managed to solve it and I was depressed for so long).
+]
 
