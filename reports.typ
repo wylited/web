@@ -24,7 +24,7 @@ A brief collation of my research and investigations from topics relating to CTF 
 
 - #link(<Secure-Communication-Advanced>)[Secure Communication (Advanced)], a writeup for a pwn (Binary Exploitation) challenge in PolyUCTF2026 that exploits Bun I/O.
 
-- #link(<Fractional-RSA>)[Fractional RSA], a writeup for a crypto (Cryptography) Homework Challenge in COMP2633 that exploits and interesting variant RSA system.
+- #link(<Fractional-RSA>)[Fractional RSA], a writeup for a crypto (Cryptography) Homework Challenge in COMP2633 that exploits an interesting variant of RSA.
 
 - My #link(<mathee>)[extended essay in mathematics], for the International Baccalaureate regarding modelling RLC electrical filters with differential equations
 
@@ -35,4 +35,6 @@ A brief collation of my research and investigations from topics relating to CTF 
 - #link(<One-Click-Decryption>)[One Click Decryption], a 4&6s (Forensics) and crypto challenge in PolyUCTF2026 that requires breaking through VMware encryption and recovering BitLocker keys from vTPM/NVRAM.
 
 - #link(<Fire-Drop>)[Fire-Drop], a miscellaneous challenge for FirebirdCTF2026 involving archive manipulation, network traffic analysis and password cracking.
+
+More coming soon!
 ]
