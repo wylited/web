@@ -7,11 +7,16 @@
 
 In my pursuit of generating websites explicitly in the manner I prefer, I end up using rather unorthodox methods of generating a website.
 
-If you've taken a look at the source for this website, linked in the bottom left corner, you might ask yourself
+If you've taken a look at the #link("https://github.com/wylited/weby")[source] for this website, you might ask yourself.
 
 == Why use Typst to generate a website?
 
-With the power of Typst, I can quite simply illustrate
+With the power of Typst, I can communicate in the most beautiful language
+
+
+$ a_0 (x) (dif ^n y)/(dif x^n) + a_1 (x) (dif ^(n-1) y)/(dif x^(n-1)) + ...  + a_(n-1)(x)(dif y)/(dif x) + a_n (x)y = r(x) $
+
+or simply just illustrate
 
 #figure(
     canvas(length: 2cm, {
@@ -55,27 +60,31 @@ With the power of Typst, I can quite simply illustrate
     })
 )
 
-or communicate in the most beautiful language
+For those not in the know #link("https://typst.app")[Typst] is a modern alternative to #link("https://www.latex-project.org")[LaTeX]. These two are software primarily designed to prepare academic and professional documents. The modern nature of typst lends itself better to generating a website.
 
-$ a_0 (x) (dif ^n y)/(dif x^n) + a_1 (x) (dif ^(n-1) y)/(dif x^(n-1)) + ...  + a_(n-1)(x)(dif y)/(dif x) + a_n (x)y = r(x) $
-
-For those not in the know #link("https://typst.app")[Typst] is a modern alternative to #link("https://www.latex-project.org")[LaTeX]. These two are software primarily designed to prepare professional or academic documents
-
-Before the birth of this website, I mostly wrote prose with #link("https://orgmode.org/")[org-mode]. The files would be parsed using a rust program into HTML and then rendered on my website (refer to webx below).
+Before the birth of this variaton of the website, I mostly wrote prose with emacs #link("https://orgmode.org/")[org-mode]. The files would be parsed using a rust program into HTML and then rendered on my website (refer to webx below).
 
 But recently, I've been wanting to publish more formal work as well, for example the #link("https://www.ibo.org/programmes/diploma-programme/curriculum/dp-core/extended-essay/")[Extended Essay] I wrote for my #link("https://www.ibo.org/programmes/diploma-programme/")[International Baccaleurate Diploma] on using ordinary differential equations to model electrical filters.
 
 Ever since 2023, I've been learning and using Typst frequently to prepare my documents. I've watched Typst and its ecosystem grow from practically nothing. Not only is Typst strong right now, but its future is especially bright as adoption increases.
 
-With the release of #link("https://typst.app/blog/2025/typst-0.14/#richer-html-export")[Typst 0.14], the typst HTML export api is more mature. So I decided to take the leap, although many things are still not complete like compiling a directory of Typst files to html. I hope through my early buy-in, pioneer the development of Typst as a static site generator.
+With the release of #link("https://typst.app/blog/2025/typst-0.14/#richer-html-export")[Typst 0.14], the typst HTML export API became more mature. So I decided to take the leap, although many things are still not complete like #strike[compiling a directory of Typst files to html. I hope through my early buy-in, I can help pioneer the development of Typst as a static site generator].
+
+NEWSFLASH! We recieved #link("https://typst.app/blog/2026/typst-0.15/#bundle-export")[Typst 0.15] with the much awaited bundle export, allowing us to compile many Typst files to many HTML files! Alongside MathML features. I had also help contribute a wee-bit in this release and hope to continue.
 
 == How exactly does this work?
 
-Although, I wouldn't exactly like to answer this question until my workflow is more concrete, but at a base, we compile individual typst files into html and layer css.
+With Typst Bundle exports this process becomes rather simple in my opinion.
 
-Specific compilation tooling can be seen in #link("https://github.com/wylited/weby/blob/main/setup.typ")[setup.typ], for example math blocks are rendered as SVGs, for now...
+The main part is this #link("https://github.com/wylited/weby/blob/7bdc523454d51e1f86597341df24e835e94ae2c6/lib.typ#L18")[wrapper] function, which utilizes the typst document API to generate a new document.
 
-This part of the autology is a work in process, as I would like to finish some other features before updating it.
+The main point of this is to prepend a breadcrumbs style navigation to my website, this relies on the name of the documents label having the same name as it's path.
+
+We can use it to render typst figures as SVGs with a show rule. This could be done on math as well, but with MathML its not really necessary.
+
+The wrapper also links to the favicon and styles.css, soon I will also add more details so that the wrapper can support a author, description and date tags to better populate both the meta fields and an RSS file for my website.
+
+I'll update this more indepth once I add these features to my website.
 
 == Naming Patterns
 
@@ -100,5 +109,4 @@ I added a few gimmicks on top that I liked, for example a song player for #link(
 However, there were quite a few downsides to webx:
 1. The serverless functions would be compiled on the first call after a long time. Thus, if my website hadn't been visited in a while, it would take a few seconds to load all the pages again and be quite annoying.
 2. My website acted more or less like an #link("https://en.wikipedia.org/wiki/Single-page_application")[SPA] without history. This would cause issues for users when they tried to share links or navigate back pages.
-
 ]
