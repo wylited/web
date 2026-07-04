@@ -23,4 +23,10 @@ If you are someone who is curious on how this website was made, read the  #link(
 A series of some #link(<Reports>)[technical reports and writeups], on a breadth of academic topics. \
 If non-fiction is more of your style, a collection of #link(<Prose>)[prose]. \
 Or perhaps you don't like reading at all, in that case I have some #link(<Illustrations>)[illustrations].
+
+== Other websites
+
+I hope to refer some more websites I enjoy in the future, but for now:
+
+If you are someone who is curious on how other websites are made, you can visit them on the #link("https://meta-ring.hedy.dev/")[meta-ring]! Here are the #link("https://meta-ring.hedy.dev/previous")[previous] and #link("https://meta-ring.hedy.dev/next")[next] website.
 ]
