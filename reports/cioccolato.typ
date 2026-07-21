@@ -198,6 +198,4 @@ Running this script retrieves the flag:
 PUCTF26{Tr1pl3_Ch0c0l4t3_1s_Th3_B3st_2Q1WUFjr6v3W9iuUjuwFqPDzQvrhCPcM}
 226 Transfer complete.
 ```
-
-#line(length: 100%)
 ]

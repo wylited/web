@@ -130,6 +130,4 @@ Running the script extracts the flag:
     Connection closed. undefined
 [+] FLAG: PUCTF26{t8p_h77p_t0g5t2e9_wtKfM1FlxJOm0jKJd2saajwF0pr2dNDX}HTTP/1.1 400 Bad Request
 ```
-
-#line(length: 100%)
 ]

@@ -1,4 +1,5 @@
 #import "lib.typ": page, serve
+#import "@preview/suiji:0.5.1": *
 
 #serve(("favicon.ico", "styles.css", "colors.css", "typography.css", "fonts.css"))
 #include "illustrations.typ"
@@ -6,7 +7,19 @@
 #include "reports.typ"
 #include "meta.typ"
 
+#let quotes = (
+  "A compiler generated this code",
+  "A human living on caffeine and hopefully enough sleep wrote this code",
+  "Best viewed by another human with logical reasoning and a concious mind",
+  "Links link links that link links to linked links, while linked links link linkers to links whose links link further linked links",
+)
+
+#let today = datetime.today()
+#let rng = gen-rng-f(today.day() + today.month() * 100)
+#let (_, quote) = choice-f(rng, quotes)
+
 #page("index.html", title: [Home], lbl: "index")[
+
 = Hey, I'm wylited
 
 That's a psuedonym, you probably don't know me. Notably I'm
@@ -15,7 +28,11 @@ That's a psuedonym, you probably don't know me. Notably I'm
 - Studying a Bachelors in Computer Engineering #sym.at #link("https://hkust.edu.hk/")[HKUST] '29
 - Your local #link("https://rust-lang.org")[rust-lang] and #link("https://typst.app/")[typst] addict as well as a #link("https://nixos.org")[nix] and #link("https://github.com/doomemacs/doomemacs")[doom] #link("https://www.gnu.org/s/emacs/")[emacs] user
 
-Currently Reading: #link("https://en.wikipedia.org/wiki/The_King_in_Yellow")[The King in Yellow] - #link("https://en.wikipedia.org/wiki/Robert_W._Chambers")[Robert W. Chambers]
+#quote
+
+Currently reaading: #link("https://en.wikipedia.org/wiki/Odyssey")[The Oddysey] - #link("https://en.wikipedia.org/wiki/Homer")[Homer] - #link("https://en.wikipedia.org/wiki/Emily_Wilson_(classicist)")[Emily Wilson]
+// I'll get back to reading the king in yellow in some time
+// Currently Reading: #link("https://en.wikipedia.org/wiki/The_King_in_Yellow")[The King in Yellow] - #link("https://en.wikipedia.org/wiki/Robert_W._Chambers")[Robert W. Chambers]
 
 == Explore other pages
 

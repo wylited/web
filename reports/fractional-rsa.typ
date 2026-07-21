@@ -141,6 +141,4 @@ As we said earlier, $phi(n) = (p_1-1)(p_2-1)...(p_(10)-1)$.
 We just need to compute $d equiv e^(-1) mod phi(n)$.
 
 Then we can trivially decrypt the flag with $ m = c^d mod n $
-
-#line(length: 100%)
 ]
