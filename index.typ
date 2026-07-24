@@ -30,7 +30,7 @@ That's a psuedonym, you probably don't know me. Notably I'm
 
 #quote
 
-Currently reaading: #link("https://en.wikipedia.org/wiki/Odyssey")[The Oddysey] - #link("https://en.wikipedia.org/wiki/Homer")[Homer] - #link("https://en.wikipedia.org/wiki/Emily_Wilson_(classicist)")[Emily Wilson]
+Currently reading: #link("https://en.wikipedia.org/wiki/Odyssey")[The Oddysey] - #link("https://en.wikipedia.org/wiki/Homer")[Homer] - #link("https://en.wikipedia.org/wiki/Emily_Wilson_(classicist)")[Emily Wilson]
 // I'll get back to reading the king in yellow in some time
 // Currently Reading: #link("https://en.wikipedia.org/wiki/The_King_in_Yellow")[The King in Yellow] - #link("https://en.wikipedia.org/wiki/Robert_W._Chambers")[Robert W. Chambers]
 
