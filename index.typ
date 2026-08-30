@@ -8,15 +8,17 @@
 #include "meta.typ"
 
 #let quotes = (
-  "A compiler generated this code",
-  "A human living on caffeine and hopefully enough sleep wrote this code",
-  "Best viewed by another human with logical reasoning and a concious mind",
+  "A compiler generated the code for this website",
+  "A human living on caffeine and hopefully enough sleep wrote the code for this website",
+  "This page is best viewed by another human with logical reasoning and a concious mind",
   "Links link links that link links to linked links, while linked links link linkers to links whose links link further linked links",
+  "Redditor 1: I just discovered this thing, isn’t it cool.
+Redditor 2: Oh, there’s an Emacs mode for that.",
 )
 
 #let today = datetime.today()
-#let rng = gen-rng-f(today.day() + today.month() * 100)
-#let (_, quote) = choice-f(rng, quotes)
+#let rng = gen-rng-f(today.day()*10000 + today.month() * 100 + today.year())
+#let (_, quote-text) = choice-f(rng, quotes)
 
 #page("index.html", title: [Home], lbl: "index")[
 
@@ -28,7 +30,9 @@ That's a psuedonym, you probably don't know me. Notably I'm
 - Studying a Bachelors in Computer Engineering #sym.at #link("https://hkust.edu.hk/")[HKUST] '29
 - Your local #link("https://rust-lang.org")[rust-lang] and #link("https://typst.app/")[typst] addict as well as a #link("https://nixos.org")[nix] and #link("https://github.com/doomemacs/doomemacs")[doom] #link("https://www.gnu.org/s/emacs/")[emacs] user
 
-#quote
+#quote(block: true)[
+  #quote-text
+]
 
 Currently reading: #link("https://en.wikipedia.org/wiki/Odyssey")[The Oddysey] - #link("https://en.wikipedia.org/wiki/Homer")[Homer] - #link("https://en.wikipedia.org/wiki/Emily_Wilson_(classicist)")[Emily Wilson]
 // I'll get back to reading the king in yellow in some time
