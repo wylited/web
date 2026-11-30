@@ -30,6 +30,8 @@ That's a psuedonym, you probably don't know me. Notably I'm
 - Studying a Bachelors in Computer Engineering #sym.at #link("https://hkust.edu.hk/")[HKUST] '29
 - Your local #link("https://rust-lang.org")[rust-lang] and #link("https://typst.app/")[typst] addict as well as a #link("https://nixos.org")[nix] and #link("https://github.com/doomemacs/doomemacs")[doom] #link("https://www.gnu.org/s/emacs/")[emacs] user
 
+
+Quote of the commit: 
 #quote(block: true)[
   #quote-text
 ]
