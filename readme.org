@@ -1,6 +1,6 @@
 Note: this project is still extremely *experimental*
 
-* weby
+* web
 /Cause why not/
 
 An opinionated personal website written in typst.

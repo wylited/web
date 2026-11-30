@@ -7,7 +7,7 @@
 
 In my pursuit of generating websites explicitly in the manner I prefer, I end up using rather unorthodox methods of generating a website.
 
-If you've taken a look at the #link("https://github.com/wylited/weby")[source] for this website, you might ask yourself.
+If you've taken a look at the #link("https://github.com/wylited/web")[source] for this website, you might ask yourself.
 
 == Why use Typst to generate a website?
 
@@ -76,7 +76,7 @@ NEWSFLASH! We recieved #link("https://typst.app/blog/2026/typst-0.15/#bundle-exp
 
 With Typst Bundle exports this process becomes rather simple in my opinion.
 
-The main part is this #link("https://github.com/wylited/weby/blob/7bdc523454d51e1f86597341df24e835e94ae2c6/lib.typ#L18")[wrapper] function, which utilizes the typst document API to generate a new document.
+The main part is this #link("https://github.com/wylited/web/blob/7bdc523454d51e1f86597341df24e835e94ae2c6/lib.typ#L18")[wrapper] function, which utilizes the typst document API to generate a new document.
 
 The main point of this is to prepend a breadcrumbs style navigation to my website, this relies on the name of the documents label having the same name as it's path.
 
@@ -88,7 +88,7 @@ I'll update this more indepth once I add these features to my website.
 
 == Naming Patterns
 
-My first personal website (that I'm proud enough to claim my own), was named #link("https://github.com/wylited/webx")[webx] for its (ab)use of #link("https://htmx.org/")[htmx]. Later, I'll discuss in depth my (ab)use of vercel serverless rust functions to generate an entire static site.
+My first personal website (that I'm proud enough to claim my own), was named #link("https://github.com/wylited/web/tree/old")[webx] for its (ab)use of #link("https://htmx.org/")[htmx]. Later, I'll discuss in depth my (ab)use of vercel serverless rust functions to generate an entire static site.
 
 Likewise, since I now use to Typst to generate my website, _weby_ not only sequentially follows _webx_, but also uses the *y* from Typst, alike to using *x* from htmx.
 
